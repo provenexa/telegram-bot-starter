@@ -1,4 +1,4 @@
-# Build your own Telegram bot
+# Build your own Telegram bot and run it locally
 
 Made for the Thane AI Club, 13 December 2026. The AI is free and runs on your own computer.
 
