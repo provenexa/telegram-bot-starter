@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your own Telegram bot | Thane AI Club</title>
+<meta name="description" content="Guides and two small bots to copy. Free to run on your own computer. Made for the Thane AI Club.">
+<style>
+:root{--bg:#f2f1ed;--card:#fff;--ink:#111;--soft:#55534d;--line:#111;--hair:#d9d7d0;--green:#1d5c45}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1a;--card:#252522;--ink:#ece9e1;--soft:#aba79c;--line:#ece9e1;--hair:#3b3a36;--green:#8fb9a2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 24px 40px}
+.tag{font-size:14px;color:var(--green);font-weight:700;margin:0 0 14px}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.05;letter-spacing:-.02em;margin:0 0 16px;max-width:14ch}
+.lead{font-size:20px;color:var(--soft);margin:0 0 28px;max-width:46ch}
+.btn{display:inline-block;background:var(--green);color:var(--bg);text-decoration:none;font-weight:700;padding:14px 22px}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+h2{font-size:24px;letter-spacing:-.01em;margin:56px 0 0;padding-top:14px;border-top:2px solid var(--line)}
+.row{display:grid;grid-template-columns:36px 1fr auto;gap:4px 14px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--hair);color:inherit;text-decoration:none}
+.row b{font-size:18px}.row i{font-style:normal;color:var(--green);font-weight:700}
+.row span{grid-column:2;color:var(--soft)}.row em{font-style:normal;color:var(--green);font-weight:700;grid-column:3;grid-row:1}
+a.row:hover b{text-decoration:underline}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:20px}.card p{margin:0;color:var(--soft)}.card a{color:var(--green);font-weight:700;margin-top:auto}
+ul{padding-left:20px;margin:16px 0 0}li{margin:8px 0}
+footer{background:#111;color:#f2f1ed}footer div{max-width:860px;margin:0 auto;padding:24px;display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:space-between;font-size:15px}
+footer a{color:#f2f1ed}
+@media(max-width:640px){main{padding-top:36px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<p class="tag">Thane AI Club, 13 December 2026</p>
+<h1>Build your own Telegram bot</h1>
+<p class="lead">It answers your customers, takes orders and turns a photo of a bill into a row in a sheet. The AI is free and runs on your own computer.</p>
+<a class="btn" href="downloads/telegram-bot-starter.zip" download>Download everything</a>
+
+<h2>Read these first</h2>
+<a class="row" href="guides/1-telegram-bots-for-your-business.pdf"><i>1</i><b>What a bot can do for a small business</b><em>PDF</em><span>Uses, how to make one, and how to keep it safe.</span></a>
+<a class="row" href="guides/2-how-the-bot-works.pdf"><i>2</i><b>What happens behind the bot</b><em>PDF</em><span>One page. Which steps the AI does, and which steps it doesn't.</span></a>
+<a class="row" href="guides/3-set-up-a-free-ai-and-a-bot.pdf"><i>3</i><b>Set up a free AI and your bot</b><em>PDF</em><span>Six steps, from installing the AI to the first answer.</span></a>
+<a class="row" href="guides/4-sample-bills-to-try.pdf"><i>4</i><b>Sample bills to try</b><em>PDF</em><span>Made-up bills. Print one and photograph it.</span></a>
+
+<h2>Two bots to copy</h2>
+<div class="two">
+<div class="card"><h3>Starter bot</h3><p>One small file. It answers questions from the facts you write. Guide 3 uses this one.</p><a href="starter-bot/my_bot.py" download>Get my_bot.py</a></div>
+<div class="card"><h3>Shop bot</h3><p>The full one: questions, orders, bills, a monthly total. Send /inside and it explains each step as it works.</p><a href="downloads/shop-bot.zip" download>Get the shop bot</a></div>
+</div>
+
+<h2>Before you use it for real</h2>
+<ul>
+<li>The key from BotFather is a password. Never put it in a chat, a screenshot or on GitHub.</li>
+<li>Tell the bot who it may answer. It ignores everyone else.</li>
+<li>Small AI models make mistakes. This one did well in English and Hindi in our tests, but poorly in Marathi. Ask it your own questions first.</li>
+<li>Let a person check anything about money.</li>
+<li>The bot works only while your computer and its window are open.</li>
+</ul>
+</main>
+<footer><div><span>Sumit Jaswal, Founder, Provenexa Research Pvt Ltd</span><a href="https://provenexa.com/?ref=thaneai">provenexa.com</a></div></footer>
+</body>
+</html>
